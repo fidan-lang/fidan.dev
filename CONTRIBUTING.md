@@ -71,6 +71,8 @@ npm run docs:check:links
 npm run lint
 npm run check
 npm run build
+# On a fresh machine, install the browser binaries once; npm ci does not do this.
+npx playwright install chromium
 npm run e2e
 ```
 
